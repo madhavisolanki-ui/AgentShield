@@ -1,11 +1,40 @@
+# Dependencies & Virtual Environments
 node_modules/
-dist/
 .venv/
+venv/
 backend/.venv/
+backend/venv/
+
+# Build Outputs
+dist/
+build/
+
+# Environment Variables & Secrets
 .env
+.env.*
+!.env.example
 backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Local Databases
 *.db
+*.sqlite
+*.sqlite3
 backend/*.db
+
+# Python Cache & Tests
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
 backend/.pytest_cache/
-backend/**/__pycache__/
-*.pyc
+.coverage
+
+# Logs & OS / Editor Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
