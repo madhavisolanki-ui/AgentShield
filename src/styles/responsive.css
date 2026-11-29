@@ -1,0 +1,137 @@
+/* Laptop (<= 1280px) */
+@media (max-width: 1280px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cards-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .onboarding-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .split-grid,
+  .split-grid-equal,
+  .split-grid-lab,
+  .settings-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Tablet & Drawer Breakpoint (<= 900px) */
+@media (max-width: 900px) {
+  .sidebar {
+    position: fixed;
+    inset-block: 0;
+    inset-inline-start: 0;
+    z-index: 30;
+    height: 100dvh;
+    transform: translateX(-100%);
+  }
+
+  .sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close-btn {
+    display: inline-flex;
+  }
+
+  .mobile-backdrop.is-open {
+    display: block;
+  }
+
+  .topbar-mobile-btn {
+    display: inline-flex;
+  }
+
+  .topbar-collapse-btn {
+    display: none;
+  }
+
+  .topbar-search {
+    display: none;
+  }
+
+  .topbar {
+    padding: 0 18px;
+  }
+
+  .main-container {
+    padding: 20px 18px;
+  }
+
+  .onboarding-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Small Tablet / Large Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .profile-meta {
+    display: none;
+  }
+
+  .profile-menu-header {
+    display: block;
+  }
+
+  .kpi-grid-3,
+  .cards-grid-3,
+  .lab-form-row-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Mobile (<= 640px, verified at 390px) */
+@media (max-width: 640px) {
+  .topbar {
+    padding: 0 14px;
+  }
+
+  .topbar-breadcrumb-root,
+  .topbar-breadcrumb-sep {
+    display: none;
+  }
+
+  .topbar-actions {
+    gap: 8px;
+  }
+
+  .topbar-profile-wrap {
+    padding-inline-start: 8px;
+  }
+
+  .main-container {
+    padding: 16px 14px;
+  }
+
+  .kpi-grid,
+  .onboarding-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .cards-grid-3,
+  .onboarding-grid {
+    padding: 14px;
+  }
+
+  .panel-padded {
+    padding: 18px;
+  }
+
+  .page-title {
+    font-size: 22px;
+  }
+
+  .auth-card {
+    padding: 24px;
+  }
+
+  .approval-card {
+    padding: 18px;
+  }
+}
